@@ -47,4 +47,3 @@
   </tr>
 </table>
 
-<p align="center"><sub>Fatto, e con stile.</sub></p>
