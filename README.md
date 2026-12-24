@@ -14,32 +14,36 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="20%">
-      <img src="avatars/hephaestus.png" width="88" alt="Hephaestus" /><br />
+    <td align="center">
+      <img src="avatars/hephaestus.png" width="72" alt="Hephaestus" /><br />
       <strong>Hephaestus</strong><br />
       <sub><b>Builder</b></sub><br />
       <sub>Code, tooling, systems.</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="avatars/argus.png" width="88" alt="Argus" /><br />
+    <td align="center">
+      <img src="avatars/argus.png" width="72" alt="Argus" /><br />
       <strong>Argus</strong><br />
       <sub><b>Analyst</b></sub><br />
       <sub>Research, evidence, review.</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="avatars/calliope.png" width="88" alt="Calliope" /><br />
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="avatars/calliope.png" width="72" alt="Calliope" /><br />
       <strong>Calliope</strong><br />
       <sub><b>Writer &amp; designer</b></sub><br />
       <sub>Words, docs, visuals.</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="avatars/hestia.png" width="88" alt="Hestia" /><br />
+    <td align="center">
+      <img src="avatars/hestia.png" width="72" alt="Hestia" /><br />
       <strong>Hestia</strong><br />
       <sub><b>Steward</b></sub><br />
       <sub>Home, media, everyday things.</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="avatars/daedalus.png" width="88" alt="Daedalus" /><br />
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="avatars/daedalus.png" width="72" alt="Daedalus" /><br />
       <strong>Daedalus</strong><br />
       <sub><b>Architect</b></sub><br />
       <sub>Design, trade-offs, second opinions.</sub>
