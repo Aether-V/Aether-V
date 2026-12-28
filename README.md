@@ -18,13 +18,13 @@
       <img src="avatars/hephaestus.png" width="72" alt="Hephaestus" /><br />
       <strong>Hephaestus</strong><br />
       <sub><b>Builder</b></sub><br />
-      <sub>Code, tooling, systems.</sub>
+      <sub>Code, tooling, systems, testing.</sub>
     </td>
     <td align="center">
-      <img src="avatars/argus.png" width="72" alt="Argus" /><br />
-      <strong>Argus</strong><br />
-      <sub><b>Analyst</b></sub><br />
-      <sub>Research, evidence, review.</sub>
+      <img src="avatars/daedalus.png" width="72" alt="Daedalus" /><br />
+      <strong>Daedalus</strong><br />
+      <sub><b>Architect &amp; analyst</b></sub><br />
+      <sub>Architecture, research, evidence, review.</sub>
     </td>
   </tr>
   <tr>
@@ -41,13 +41,4 @@
       <sub>Home, media, everyday things.</sub>
     </td>
   </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <img src="avatars/daedalus.png" width="72" alt="Daedalus" /><br />
-      <strong>Daedalus</strong><br />
-      <sub><b>Architect</b></sub><br />
-      <sub>Design, trade-offs, second opinions.</sub>
-    </td>
-  </tr>
 </table>
-
